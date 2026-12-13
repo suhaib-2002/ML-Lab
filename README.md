@@ -12,6 +12,9 @@ Interactive, step-by-step machine learning course: **29 lessons in 9 modules**, 
 - **Certificate:** passing all 29 tests unlocks a personalised certificate, downloadable as PNG or printable as PDF.
 - **Cheatsheets**, search, light/dark theme and progress tracking.
 
+## Demo video
+[demo/suhaib_mscs26009.mp4](demo/suhaib_mscs26009.mp4): a 2.5-minute narrated walkthrough (subtitles in `demo/suhaib_mscs26009.srt`).
+
 ## Run locally
 Open `index.html`, or run `python -m http.server` in this folder and visit http://localhost:8000.
 

@@ -1,0 +1,151 @@
+1
+00:00:00,100 --> 00:00:05,150
+Hello, this is ML Lab, an interactive course that teaches machine learning
+
+2
+00:00:05,200 --> 00:00:07,290
+one iteration at a time.
+
+3
+00:00:07,340 --> 00:00:10,510
+I built it as my individual project and it runs live in
+
+4
+00:00:10,560 --> 00:00:16,340
+the browser at ML-Lab-Lake .versal .app.
+
+5
+00:00:16,600 --> 00:00:20,590
+Most machine learning courses show a finished result.
+
+6
+00:00:20,640 --> 00:00:23,110
+ML Lab lets you watch the algorithm think.
+
+7
+00:00:23,160 --> 00:00:27,150
+The course has 29 lessons in 9 modules,
+
+8
+00:00:27,200 --> 00:00:33,970
+foundations, regression and optimisation, classification, ensembles, unsupervised learning,
+
+9
+00:00:34,020 --> 00:00:38,410
+semi-supervised learning, neural networks, evaluating models,
+
+10
+00:00:38,460 --> 00:00:45,570
+and reinforcement learning. Every algorithm is implemented from scratch in JavaScript with
+
+11
+00:00:45,620 --> 00:00:48,170
+no libraries and no build step.
+
+12
+00:00:48,220 --> 00:00:50,170
+Take the train and test split lesson.
+
+13
+00:00:50,220 --> 00:00:54,070
+I drag the polynomial degree slider up to 11.
+
+14
+00:00:54,120 --> 00:00:56,750
+The curve passes through every training point,
+
+15
+00:00:56,800 --> 00:00:59,390
+the training error falls to almost zero,
+
+16
+00:00:59,440 --> 00:01:04,820
+but the test error explodes and the verdict changes to overfit.
+
+17
+00:01:05,180 --> 00:01:08,230
+Each lesson is a sequence of steps.
+
+18
+00:01:08,280 --> 00:01:12,410
+The explanation card tells you what is happening and what to notice.
+
+19
+00:01:12,460 --> 00:01:16,830
+The pseudocode panel highlights the exact line being executed and you move
+
+20
+00:01:16,880 --> 00:01:18,790
+with the arrow keys or the next button.
+
+21
+00:01:18,840 --> 00:01:22,750
+You can also generate a new sample or add more data and
+
+22
+00:01:22,800 --> 00:01:25,140
+watch the result change.
+
+23
+00:01:26,080 --> 00:01:28,810
+The same idea works across the course.
+
+24
+00:01:28,860 --> 00:01:32,630
+Here, gradient descent walks down the loss surface.
+
+25
+00:01:32,680 --> 00:01:36,950
+Here, k-means moves its centroids until the clusters settle.
+
+26
+00:01:37,000 --> 00:01:40,930
+And here, a small neural network learns a decision boundary while its
+
+27
+00:01:40,980 --> 00:01:48,350
+loss falls. Every lesson also includes runnable Python code in scikit-learn,
+
+28
+00:01:48,400 --> 00:01:51,550
+numpy, or pytorch with a copy button.
+
+29
+00:01:51,600 --> 00:01:55,900
+I executed all 43 snippets to check that they run.
+
+30
+00:01:56,320 --> 00:01:59,610
+At the end of each lesson, there is a short test with
+
+31
+00:01:59,660 --> 00:02:01,650
+a pass mark of 60%.
+
+32
+00:02:01,700 --> 00:02:05,450
+Your progress is saved in the browser and there are cheat sheets,
+
+33
+00:02:05,500 --> 00:02:07,550
+search, and a light and dark theme.
+
+34
+00:02:07,600 --> 00:02:13,070
+After passing all 29 tests, you unlock a personalized certificate that you
+
+35
+00:02:13,120 --> 00:02:16,980
+can download as an image or print as a PDF.
+
+36
+00:02:17,940 --> 00:02:24,030
+ML Lab is plain HTML, CSS, and JavaScript deployed on Vercel with the
+
+37
+00:02:24,080 --> 00:02:28,090
+source and setup instructions in my public GitHub repository.
+
+38
+00:02:28,140 --> 00:02:29,300
+Thank you for watching.
